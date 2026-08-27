@@ -1,0 +1,8 @@
+{
+  "name": "Apportion Android",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "install": "printf 'sdk.dir=%s\\n' \"$ANDROID_SDK_ROOT\" > local.properties && chmod +x gradlew && ./gradlew assembleDebug testDebugUnitTest --no-daemon"
+}
